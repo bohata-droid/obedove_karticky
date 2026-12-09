@@ -1,0 +1,7 @@
+# Saved pupil lists and exported PDFs do not belong in the repository.
+*.pdf
+*.json
+!package.json
+!package-lock.json
+.DS_Store
+Thumbs.db
